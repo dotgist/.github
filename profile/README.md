@@ -1,4 +1,4 @@
-![dotgist](img/dotgistbanner.png)
+![dotgist](img/dotgistbannergit.png)
 
 **dotgist** is a platform that accepts applications from people with intermediate to advanced knowledge of software, those who have achieved significant success in the software sector, and those with promising ideas. We are currently working on a website project for dotgist.
 
