@@ -4,7 +4,7 @@
 
 **Experienced developers, building alongside rising talent.**
 
-[Apply on Discord](https://discord.dotgist.org) · [About](#about) · [Who can apply](#who-can-apply)
+[Apply on Discord](https://discord.dotgist.org) · [Website](https://dotgist.org) · [Who can apply](#who-can-apply)
 
 </div>
 
