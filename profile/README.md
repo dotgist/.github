@@ -1,12 +1,18 @@
 <div align="center">
 
-![dotgist](img/dotgistbannergitt.png)
+<img src="img/dotgistbannergitt.png" alt="dotgist" width="100%">
 
-[Apply on Discord](https://discord.dotgist.org) · [Website](https://dotgist.org) · [Who can apply](#who-can-apply)
+<br><br>
+
+<a href="https://discord.dotgist.org"><img src="img/btn-discord.png" alt="Apply on Discord" height="40"></a>
+&nbsp;
+<a href="https://dotgist.org"><img src="img/btn-website.png" alt="Website" height="40"></a>
+&nbsp;
+<a href="#who-can-apply"><img src="img/btn-apply.png" alt="Who can apply" height="40"></a>
 
 </div>
 
-## About
+## About Us
 
 dotgist is an application-based developer community where seasoned engineers and newer developers build games, websites and tools in the same place.
 
