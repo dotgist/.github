@@ -12,11 +12,11 @@
 
 </div>
 
-## About Us
+## <img src="img/h-about.png" alt="About us" width="100%">
 
 dotgist is an application-based developer community where seasoned engineers and newer developers build games, websites and tools in the same place.
 
-## What we do
+## <img src="img/h-what.png" alt="What we do" width="100%">
 
 - **Build together:** work on real projects as a team
 - **Share what we know:** trade knowledge and experience
@@ -24,7 +24,8 @@ dotgist is an application-based developer community where seasoned engineers and
 
 We're currently building the dotgist website.
 
-## Who can apply
+<a name="who-can-apply"></a>
+## <img src="img/h-apply.png" alt="Who can apply" width="100%">
 
 You're a good fit if **any** of these sounds like you:
 
@@ -32,6 +33,6 @@ You're a good fit if **any** of these sounds like you:
 - You've achieved something significant in the software industry
 - You have a promising idea
 
-## Join us
+## <img src="img/h-join.png" alt="Join us" width="100%">
 
 Applications are open on our Discord server: **[discord.dotgist.org](https://discord.dotgist.org)**
