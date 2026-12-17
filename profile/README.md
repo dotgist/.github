@@ -2,8 +2,6 @@
 
 ![dotgist](img/dotgistbannergitt.png)
 
-**Experienced developers, building alongside rising talent.**
-
 [Apply on Discord](https://discord.dotgist.org) · [Website](https://dotgist.org) · [Who can apply](#who-can-apply)
 
 </div>
