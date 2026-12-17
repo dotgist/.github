@@ -2,7 +2,7 @@
 
 <img src="img/dotgistbannergitt.png" alt="dotgist" width="100%">
 
-<br><br>
+<br>
 
 <a href="https://discord.dotgist.org"><img src="img/btn-discord.png" alt="Apply on Discord" height="40"></a>
 &nbsp;
