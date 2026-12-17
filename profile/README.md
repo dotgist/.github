@@ -1,16 +1,33 @@
-![dotgist](img/dotgistbannergit.png)
+<div align="center">
 
-**dotgist** is a platform that accepts applications from people with intermediate to advanced knowledge of software, those who have achieved significant success in the software sector, and those with promising ideas. We are currently working on a website project for dotgist.
+![dotgist](img/dotgistbannergitt.png)
 
-## Who can apply?
-- Developers with intermediate to senior-level knowledge in software
-- People who have achieved significant success in the software industry
-- People with a promising idea
+**Experienced developers, building alongside rising talent.**
+
+[Apply on Discord](https://discord.dotgist.org) · [About](#about) · [Who can apply](#who-can-apply)
+
+</div>
+
+## About
+
+dotgist is an application-based developer community where seasoned engineers and newer developers build games, websites and tools in the same place.
 
 ## What we do
-- Build projects together
-- Share knowledge and experience
-- Learn from people who ship
+
+- **Build together:** work on real projects as a team
+- **Share what we know:** trade knowledge and experience
+- **Learn from people who ship:** see how things actually get finished
+
+We're currently building the dotgist website.
+
+## Who can apply
+
+You're a good fit if **any** of these sounds like you:
+
+- You're an intermediate or senior developer
+- You've achieved something significant in the software industry
+- You have a promising idea
 
 ## Join us
-[Apply on our Discord server](discord.dotgist.org)
+
+Applications are open on our Discord server: **[discord.dotgist.org](https://discord.dotgist.org)**
