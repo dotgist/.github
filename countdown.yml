@@ -1,0 +1,28 @@
+name: Countdown
+
+on:
+  schedule:
+    - cron: "7 * * * *" # hourly
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+jobs:
+  update:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+
+      - name: Generate SVG
+        run: python3 .github/countdown.py
+
+      - name: Publish to countdown branch
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git checkout --orphan countdown
+          git reset
+          git add countdown.svg
+          git commit -m "chore: update countdown"
+          git push --force origin countdown
