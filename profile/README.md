@@ -3,6 +3,8 @@
 <img src="img/dotgistbannergitt.png" alt="dotgist" width="100%">
 
 <br>
+<img src="https://raw.githubusercontent.com/dotgist/.github/countdown/countdown.svg" alt="Countdown to 26 December 2026" width="100%">
+<br>
 
 <a href="https://discord.dotgist.org"><img src="img/btn-discord.png" alt="Apply on Discord" height="40"></a>
 &nbsp;
